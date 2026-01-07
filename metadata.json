@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Azure Horizon Studio",
+  "description": "A sophisticated, professional creative suite entirely themed in deep blues and cyans, featuring AI-powered chat, image generation, and data visualization.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
